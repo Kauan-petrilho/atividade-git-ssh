@@ -3,3 +3,4 @@ Idade: 18 anos
 Cidade: Londrina
 Nesta atividade estou aprendendo a trabalhar com SSH e gerenciamento de branches.
 Esta linha foi adicionada diretamente pelo GitHub em uma branch separada.
+Adicionando uma linha a partir da branch alteracao-local.
