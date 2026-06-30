@@ -1,3 +1,4 @@
 Nome: Kauan
 Idade: 18 anos
 Cidade: Londrina
+Nesta atividade estou aprendendo a trabalhar com SSH e gerenciamento de branches.
