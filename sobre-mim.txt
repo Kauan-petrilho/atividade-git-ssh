@@ -2,3 +2,4 @@ Nome: Kauan
 Idade: 18 anos
 Cidade: Londrina
 Nesta atividade estou aprendendo a trabalhar com SSH e gerenciamento de branches.
+Esta linha foi adicionada diretamente pelo GitHub em uma branch separada.
